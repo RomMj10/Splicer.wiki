@@ -36,7 +36,7 @@ After uploading your image and successfully sliced all cells, you have option to
 </p>
 
 
-If you want to export your images sharper, you may adjust the scale of the image using the scale option at the topbar. The scale ranges from 0.5x to 4x of its resolution. This setting is useful if you want to export those images and import to other platforms
+If you want your images to appear sharper, you may adjust the scale of the image using the scale option at the topbar. The scale ranges from 0.5x to 4x of its resolution. This setting is useful if you want to export those images and import to other platforms
 
 <p align="center">
 <img  alt="image" src="https://github.com/user-attachments/assets/99e0514f-57d0-49b0-9217-6c3d72025516" />
