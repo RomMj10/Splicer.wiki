@@ -2,11 +2,11 @@
 
 ## How it works?
 Upload a valid file first. You may use two methods: Upload button at the right top corner OR simply drag the image. You can only import valid image files (PNG, JPEG, etc..)
-<img width="1697" height="966" alt="image" src="https://github.com/user-attachments/assets/c81a9141-5f0a-44c5-adeb-cd6da29f2588" />
+<img  alt="image" src="https://github.com/user-attachments/assets/c81a9141-5f0a-44c5-adeb-cd6da29f2588" />
 
 After uploading your file, you can adjust your cell slices on the left-side of the screen
 
-<img width="1711" height="980" alt="image" src="https://github.com/user-attachments/assets/547d8e23-aa71-4763-bf5b-89511d55410e" />
+<img  alt="image" src="https://github.com/user-attachments/assets/547d8e23-aa71-4763-bf5b-89511d55410e" />
 
 
 ### Slice settings
@@ -21,7 +21,7 @@ The first setting you see from the sidebar is the slicing <b>Type</b>. There are
 `Padding` - Add border/space between your slices
 
 `Name Prefix` - What name prefix would they add when slicing your images?; example: `block_texture_atlas` was named, then the slices will contain those along with their index number. Very useful when you have a certain naming convention in mind
-<img width="1694" height="970" alt="image" src="https://github.com/user-attachments/assets/83094ce5-2279-448c-8fb4-e9963b00f5be" />
+<img  alt="image" src="https://github.com/user-attachments/assets/83094ce5-2279-448c-8fb4-e9963b00f5be" />
 
 `Skip fully transparent cells` - looks for non-transparent pixels inside the cell. If there's none, skipped it!
 
@@ -32,12 +32,12 @@ After uploading your image and successfully sliced all cells, you have option to
 
 *Example: I want to export my block textures based on their names, you can do that by clicking their names on the field and edit the values*
 <p align="center">
-  <img width="632" height="450" alt="image" src="https://github.com/user-attachments/assets/4c522cf3-2c1c-4a68-978f-9c96e403a36f" />
+  <img  alt="image" src="https://github.com/user-attachments/assets/4c522cf3-2c1c-4a68-978f-9c96e403a36f" />
 </p>
 
 
 If you want to export your images sharper, you may adjust the scale of the image using the scale option at the topbar. The scale ranges from 0.5x to 4x of its resolution. This setting is useful if you want to export those images and import to other platforms
 
 <p align="center">
-<img width="490" height="259" alt="image" src="https://github.com/user-attachments/assets/99e0514f-57d0-49b0-9217-6c3d72025516" />
+<img  alt="image" src="https://github.com/user-attachments/assets/99e0514f-57d0-49b0-9217-6c3d72025516" />
 </p>
