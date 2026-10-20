@@ -52,7 +52,7 @@ To edit multiple files, first you need to select the first slice. Then hold shif
 <img alt="image" src="https://github.com/user-attachments/assets/bf5e3c7a-1b2b-4e85-9ed2-159a0d6cc282" />
 </p>
 
-Alternatively, you will able to select sliced cells at the canvas when you have a hard time searching it to the list
+Alternatively, you can select sliced cells at the canvas when you are having a hard time searching it inside the list
 
 <p align="center">
 <img alt="image" src="https://github.com/user-attachments/assets/7ce54bd2-a870-44fd-be32-3ce69703fc69" />
